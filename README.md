@@ -10,7 +10,7 @@ folder transfer and dynamic resolution.
 ## Quick start
 
 ```sh
-cargo install voxl-server   # needs x264, libyuv, Opus, PulseAudio and esbuild (see Usage)
+cargo install voxl-server   # needs pkg-config, clang, x264, libyuv, Opus, PulseAudio and esbuild (see Usage)
 DISPLAY=:1 voxl             # streams display :1 and prints a link that signs you in
 ```
 
